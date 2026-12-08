@@ -50,3 +50,83 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
 }
+
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.Dictionary {
+  max-width: 80%;
+  margin: 0 auto;
+  margin-top: 30px;
+  background-color: rgb(224, 224, 224);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.results {
+  display: flex;
+  max-width: 95%;
+  margin: 0 auto;
+  flex-direction: column;
+  text-align: left;
+}
+
+.hr {
+  border: none;
+  border-top: 1px solid rgb(0, 0, 0, 0.16);
+}
+
+.searchBox {
+  width: 75%;
+  padding: 10px;
+  border: 1px solid rgb(0, 0, 0, 0.4);
+  border-radius: 15px;
+}
+
+.submitButton {
+  width: 20%;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  &:hover {
+    background-color: rgb(53, 41, 105);
+    color: white;
+    cursor: pointer;
+  }
+}
+
+.word {
+  font-weight: 500;
+  font-size: 30px;
+}
+
+.partOfSpeech {
+  font-style: italic;
+}
+
+.phonetic {
+  font-style: italic;
+}
+
+.defNumber {
+  font-weight: 500;
+}
+
+.definition {
+}
+
+.synonymsLabel {
+  font-weight: 500;
+}
+.synonymsList {
+  font-style: italic;
+}
+
+.example {
+  font-style: italic;
+}
