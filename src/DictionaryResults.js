@@ -46,13 +46,9 @@ export default function DictionaryResults(props) {
                         );
                       })}
                       <div style={{ marginBottom: "15px" }}></div>
-                      {/* {(meanings.synonyms.length !== 0 ||
-                        meanings.antonyms.length !== 0) && (
-                            <hr className="hr" />
-                            )} */}
                       {meanings.synonyms.length !== 0 && (
                         <span>
-                          <span className="synonymsLabel">Synonyms: </span>
+                          <span className="synonymsLabel"> | Synonyms: </span>
                           <span className="synonymsList">
                             {meanings.synonyms.join(", ")}
                           </span>{" "}
@@ -60,7 +56,7 @@ export default function DictionaryResults(props) {
                       )}
                       {meanings.antonyms.length !== 0 && (
                         <span>
-                          <span className="synonymsLabel">Antonyms: </span>
+                          <span className="synonymsLabel"> | Antonyms: </span>
                           <span className="synonymsList">
                             {meanings.antonyms.join(", ")}
                           </span>

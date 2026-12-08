@@ -21,6 +21,7 @@ export default function Dictionary() {
     setLoading(true);
     setError("");
     setDictionaryData(undefined);
+    // API Documentation: https://dictionaryapi.dev/
     let apiUrl = `https://api.dictionaryapi.dev/api/v2/entries/en/${searchValue}`;
 
     axios
